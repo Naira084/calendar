@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #f3f5f9;
+    color: #1f2937;
+    padding: 16px;
+}
+
+.app {
+    max-width: 960px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .07);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+    border: 0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+}
+
+.nama-hari {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7280;
+}
+
+.hari {
+    min-height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 4px;
+    background: #f9fafb;
+    border: 2px solid transparent;
+    text-align: left;
+    overflow: hidden;
+}
+
+.hari.hari-ini {
+    background: #dbeafe;
+}
+
+.hari.dipilih {
+    border-color: #2563eb;
+}
+
+.label {
+    font-size: 11px;
+    background: #2563eb;
+    color: #fff;
+    border-radius: 4px;
+    padding: 1px 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+input,
+textarea {
+    font: inherit;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.utama {
+    background: #2563eb;
+    color: #fff;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+li p {
+    font-size: 14px;
+    color: #6b7280;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+li strong {
+    overflow-wrap: anywhere;
+}
+
+.hapus {
+    background: #fee2e2;
+    color: #b91c1c;
+    align-self: start;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+    .app {
+        grid-template-columns: 1fr;
+    }
+
+    .hari {
+        min-height: 52px;
+    }
+}

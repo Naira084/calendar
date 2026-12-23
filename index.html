@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Kalender Sederhana</title>
+
+</head>
+<body>
+<main class="app">
+  <section class="card">
+    <header>
+      <button id="sebelum" aria-label="Bulan sebelumnya">&#8249;</button>
+      <h2 id="judulBulan"></h2>
+      <button id="sesudah" aria-label="Bulan berikutnya">&#8250;</button>
+    </header>
+    <div class="grid" id="kalender"></div>
+  </section>
+
+  <aside class="card">
+    <h2>Tambah Jadwal</h2>
+    <form id="form">
+      <input id="judul" placeholder="Judul" required>
+      <input id="tanggal" type="date" required>
+      <input id="jam" type="time" required>
+      <textarea id="catatan" placeholder="Catatan (opsional)" rows="3"></textarea>
+      <button class="utama" type="submit">Simpan</button>
+    </form>
+    <h2 id="judulDaftar"></h2>
+    <ul id="daftar"></ul>
+  </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
